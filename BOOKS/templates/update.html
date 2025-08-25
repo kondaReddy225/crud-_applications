@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <body>
+          <form action="" method="POST">
+              {% csrf_token %}
+           <label for="">
+              id
+              <input type="text" name="idno" id="">
+           </label><br><br>
+           <label for="">BOOKtittle
+            <input type="text" value="{{upobj.Bookname}} " name="bookno" id="">
+           </label><br><br>
+
+           <label for="">Authorname
+            <input type="text" value="{{upobj.Authorname}} " name="aut" id="">
+           </label><br><br>
+
+           <label for="">
+            publicatonyear
+            <input type="text" value="{{upobj.Publicationyear}} " name="pub" id="">
+           </label><br><br>
+           <input type="submit" value="update">
+           
+          </form>
+        </body>
+    </head>
+</html>

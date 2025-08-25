@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <body>
+            <form action="" method="post">
+                {% csrf_token %}
+                
+              <label for="">
+                BOOKNAME
+                <input type="text" name="bookno" id="">
+
+              </label><br><br>
+              <label for="">
+                AUTHORNAME
+                <input type="text" name="autname" id="">
+              </label><br><br>
+              <label for="">
+                PUBLICATIONYEAR
+                <input type="text" name="year" id="">
+              </abel><br><br>
+              <input type="submit" value="insert">
+
+
+            </form>
+            {% if jkr %}
+            <p>Data Inserted into Table</p>
+            {% endif %}
+        </body>
+    </head>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <body>
+            <center>
+            <table border="2" cellspacing="0">
+                
+                <tr><th>id</th><th>Book Tittle</th><th>Author</th><th>year of publication</th></tr>
+               
+                {% for i in result %}
+                    <tr><td>{{i.id}}</td><td> <a href="{% url 'updateurl' i.id %}">{{i.Bookname}}</a></td><td>{{i.Authorname}}</td><td>{{i.Publicationyear}}</td><td><a href="{% url 'deleteurl' i.id %}">x</a></td></tr>
+                {% endfor %}    
+           
+                
+            </table>
+            </center>  
+        </body>
+    </head>
+</html>
